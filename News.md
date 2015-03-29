@@ -113,7 +113,7 @@ I was pondering a lot about the future of highJ lately. It would be really usefu
 
 Oh, I added a new jar (version 0.5) since the old one was old...
 
-## 2011-06-13 ## 
+## 2011-06-13 ##
 
 I had yesterday problems with SVN. I _think_ I got everything right now, but if you encounter anything strange, please let me know.
 
