@@ -4,7 +4,7 @@
 
 The problem is that Java doesn't support higher order type polymorphism ("higher kinded types", as Scala calls it). E.g. it's easy to write a functor for a _given_ generic class like List:
 
-   public class ListFunctor {
+    public class ListFunctor {
       public <A,B> List<B> map(Function<A,B> fn, List<A> source) {
          ...
       }
