@@ -1,5 +1,11 @@
 # News #
 
+## 2016-05-08 ##
+
+As you can see, highJ is doing well. While Clinton works on the interesting stuff (monad transformers, do-notation, MonadRec), I try to polish the old code a little bit, adding unit tests and JavaDocs. 
+
+I'm also excited about the project [derive4j/hkt](https://github.com/derive4j/hkt) which builds an annotation processor for checking (and maybe even generating?) higher kinded types in Java. Generelly there seems some interest in the topic now, e.g. you can find higher kinded types in [javaslang](http://www.javaslang.io/), and even the guys from [functionaljava](http://www.functionaljava.org/) at least consider them. So I can officially say hereby that I did HKT in Java before it was cool...
+
 ## 2015-03-29 ##
 
 Welcome to the other side, the project has been migrated to GitHub. However, the wiki didn't make it, and _of course_ the wiki syntax differs slightly, so I have to do copy and change the wiki content myself.
