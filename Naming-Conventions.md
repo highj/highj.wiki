@@ -22,4 +22,4 @@ Sometimes type classes may return other type classes, e.g an `Arrow` may return 
 
 ## Curried Types ##
 
-You can use a `__<X,A,B>` directly in a type class which expects a type with only one type parameter, like `Functor`, as it is a "left curried" subclass of `_` (to be precise `class __<X, A, B> extends _<__.µ<X, A>, B>`). There are "underscore classes" for up to 4 parameters, but I spare you the type signatures. As in Haskell, you don't have "automatic" right currying of types, but of course it can be simulated by wrappers. 
+You can use a `__<X,A,B>` directly in a type class which expects a type with only one type parameter, like `Functor`, as it is a "left curried" subclass of `_` (to be precise `class __<X, A, B> extends _<_<X, A>, B>`). There are "underscore classes" for up to 4 parameters, but I spare you the type signatures. As in Haskell, you don't have "automatic" right currying of types, but of course it can be simulated by wrappers. 
