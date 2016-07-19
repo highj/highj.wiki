@@ -1,5 +1,7 @@
 # Welcome to highJ #
 
+ATTENTION: highJ is currently undergoing a restructuring process, so the information in the wiki might be outdated.
+
 ATTENTION: This project is just an experiment, it relies heavily on Java 8 features, and is *not* intended for production. A lot of bad things might happen:
   * Recursion is sometimes hard to avoid, which might lead to `StackOverflowError`s
   * The code isn't very efficient, there might be excessive object creation going on
