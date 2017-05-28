@@ -4,13 +4,13 @@
 
 I call classes like `List` or `T2` type constructors. The term "type constructor" requires an explanation for people with OO background: If you think about it, you'll come to the conclusion that `List` is not a real "type", because you don't create `List` instances (or at least you shouldn't, as raw types in Java are an abomination). It's more like a kind of function waiting for a type parameter to *produce* a type, e.g. `List<String>`. So the real type is something like `List<String>`, and `List` can be use to "construct" such a type.
 
-Now in highJ the "real" types look like `_<List.µ, String>` because we need to simulate higher order polymorphism, and the `µ` is used to identify these types. That's why I call these inner `µ` classes "witnesses" of the type constructor. Because these inner classes are a small (but important) detail of the mechanism, and shouldn't distract from the "real" type, I utilized the Greek letter used to abbreviate "micro" - something really small. 
+Now in highJ the "real" types look like `_<List.µ, String>` because we need to simulate higher order polymorphism, and the `µ` is used to identify these types. That's why I call these inner `µ` interfaces "witnesses" of the type constructor. Because these inner interfaces are a small (but important) detail of the mechanism, and shouldn't distract from the "real" type, I utilized the Greek letter used to abbreviate "micro" - something really small. 
 
-In cases where static function act like constructors, I usually mimic the constructor syntax by writing e.g. `static <A> Maybe<A> Maybe.newJust(A value)`.
+In cases where static function act like constructors, I usually mimic the Haskell syntax by writing e.g. `static <A> Maybe<A> Maybe.Just(A value)`.
 
 ## Higher Kinded Types ##
 
-The higher kinded objects of type `_`, `__` etc shouldn't be pronounced. They are necessary part of the mechanism, but have little own behavior. I chose that strange identifiers intentionally in order to keep them short and almost "invisible", so the attention is drawn to the more interesting type constructor name. 
+The higher kinded objects of type `__`, `__2` etc shouldn't be pronounced. They are necessary part of the mechanism, but have little own behavior. I chose that strange identifiers intentionally in order to keep them short and almost "invisible", so the attention is drawn to the more interesting type constructor name. 
 
 ## Type Classes ##
 
@@ -22,4 +22,8 @@ Sometimes type classes may return other type classes, e.g an `Arrow` may return 
 
 ## Curried Types ##
 
-You can use a `__<X,A,B>` directly in a type class which expects a type with only one type parameter, like `Functor`, as it is a "left curried" subclass of `_` (to be precise `class __<X, A, B> extends _<_<X, A>, B>`). There are "underscore classes" for up to 4 parameters, but I spare you the type signatures. As in Haskell, you don't have "automatic" right currying of types, but of course it can be simulated by wrappers. 
+You can use a `__2<X,A,B>` directly in a type class which expects a type with only one type parameter, like `Functor`, as it is a "left curried" subclass of `__` (to be precise `class __2<X, A, B> extends __<__<X, A>, B>`). There are "underscore classes" for up to 4 parameters, but I spare you the type signatures. As in Haskell, you don't have "automatic" right currying of types, but of course it can be simulated by wrappers. 
+
+## Laziness and Strictness ##
+
+If there are strict and lazy versions of the same method or class, the lazy version should be marked by appending a `$` to the name. It is really sad that Java syntax is so limited regarding identifiers, but we have to live with it.
