@@ -1,5 +1,11 @@
 # News #
 
+## 2017-05-28 ##
+
+Still alive, and making progress. Just often stuff that is necessary, but boring to write about: Documentation, tests, and classes like `Either4`.
+
+As a side note to my last post, javaslang is now [vavr](https://github.com/vavr-io/vavr). But no worries, i still like "highJ" as a name...
+
 ## 2016-05-08 ##
 
 As you can see, highJ is doing well. While Clinton works on the interesting stuff (monad transformers, do-notation, MonadRec), I try to polish the old code a little bit, adding unit tests and JavaDocs. 
